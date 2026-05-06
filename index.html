@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamlesh Medical Centre | Trusted Healthcare in Paschim Vihar, Delhi</title>
+    <meta name="description" content="Kamlesh Medical Centre - Trusted Care, Experienced Doctors. Gynecology, General Physician, Dental Care, Pregnancy Care & Diagnostics in Paschim Vihar, Delhi. Book your appointment today.">
+    <meta name="keywords" content="Kamlesh Medical Centre, doctor Paschim Vihar, gynecologist Delhi, dental care Delhi, pregnancy care, general physician Delhi, medical clinic Delhi">
+    <meta name="author" content="Kamlesh Medical Centre">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:title" content="Kamlesh Medical Centre | Trusted Healthcare in Delhi">
+    <meta property="og:description" content="Trusted Care, Experienced Doctors. Book your appointment at Kamlesh Medical Centre, Paschim Vihar.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_IN">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'poppins': ['Poppins', 'sans-serif'],
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'medical-blue': '#1e5bb5',
+                        'medical-dark': '#0d3b7a',
+                        'medical-light': '#e8f1fc',
+                        'soft-green': '#10b981',
+                        'soft-green-light': '#d1fae5',
+                        'warm-white': '#fafbfc',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #1e5bb5; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #0d3b7a; }
+
+        .hero-overlay {
+            background: linear-gradient(135deg, rgba(13, 59, 122, 0.92) 0%, rgba(30, 91, 181, 0.85) 50%, rgba(16, 185, 129, 0.75) 100%);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .float-anim { animation: float 3s ease-in-out infinite; }
+
+        @keyframes pulse-ring {
+            0% { transform: scale(0.8); opacity: 1; }
+            100% { transform: scale(1.5); opacity: 0; }
+        }
+        .pulse-ring::before {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            border-radius: 50%;
+            border: 2px solid #10b981;
+            animation: pulse-ring 1.5s ease-out infinite;
+        }
+
+        .service-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px -12px rgba(30, 91, 181, 0.25);
+        }
+
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+        .testimonial-card:hover {
+            transform: scale(1.02);
+        }
+
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #10b981;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.3s ease-in-out;
+        }
+        .mobile-menu.open {
+            transform: translateX(0);
+        }
+
+        .map-container {
+            position: relative;
+            overflow: hidden;
+            border-radius: 16px;
+        }
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .form-input {
+            transition: all 0.3s ease;
+        }
+        .form-input:focus {
+            border-color: #1e5bb5;
+            box-shadow: 0 0 0 3px rgba(30, 91, 181, 0.1);
+        }
+
+        .feature-icon {
+            transition: all 0.3s ease;
+        }
+        .feature-item:hover .feature-icon {
+            transform: scale(1.1) rotate(5deg);
+            background: #1e5bb5;
+            color: white;
+        }
+
+        .nav-scrolled {
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .whatsapp-btn {
+            background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+        }
+
+        .emergency-btn {
+            background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+        }
+
+        .star-filled { color: #fbbf24; }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        .spinner {
+            animation: spin 1s linear infinite;
+        }
+    </style>
+<base target="_blank">
+</head>
+<body class="bg-warm-white text-gray-800 antialiased">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 bg-medical-blue rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
+                        <i data-lucide="heart-pulse" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-medical-dark font-poppins leading-tight">Kamlesh Medical</h1>
+                        <p class="text-xs text-soft-green font-medium tracking-wider">CENTRE</p>
+                    </div>
+                </a>
+
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#home" class="nav-link text-sm font-medium text-gray-700 hover:text-medical-blue transition-colors">Home</a>
+                    <a href="#about" class="nav-link text-sm font-medium text-gray-700 hover:text-medical-blue transition-colors">About</a>
+                    <a href="#services" class="nav-link text-sm font-medium text-gray-700 hover:text-medical-blue transition-colors">Services</a>
+                    <a href="#booking" class="nav-link text-sm font-medium text-gray-700 hover:text-medical-blue transition-colors">Book Appointment</a>
+                    <a href="#reviews" class="nav-link text-sm font-medium text-gray-700 hover:text-medical-blue transition-colors">Reviews</a>
+                    <a href="#contact" class="nav-link text-sm font-medium text-gray-700 hover:text-medical-blue transition-colors">Contact</a>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <a href="tel:09810317641" class="hidden sm:flex items-center gap-2 bg-medical-blue text-white px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-medical-dark transition-colors shadow-lg shadow-medical-blue/30">
+                        <i data-lucide="phone" class="w-4 h-4"></i>
+                        <span>Call Now</span>
+                    </a>
+                    <button id="mobile-toggle" class="md:hidden p-2 text-gray-700 hover:text-medical-blue">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="mobile-menu fixed top-0 right-0 w-80 h-full bg-white shadow-2xl z-50 md:hidden">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-8">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-medical-blue rounded-xl flex items-center justify-center">
+                            <i data-lucide="heart-pulse" class="w-6 h-6 text-white"></i>
+                        </div>
+                        <span class="font-bold text-medical-dark font-poppins">Kamlesh Medical</span>
+                    </div>
+                    <button id="mobile-close" class="p-2 text-gray-500 hover:text-red-500">
+                        <i data-lucide="x" class="w-6 h-6"></i>
+                    </button>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <a href="#home" class="mobile-link text-lg font-medium text-gray-700 hover:text-medical-blue py-2 border-b border-gray-100">Home</a>
+                    <a href="#about" class="mobile-link text-lg font-medium text-gray-700 hover:text-medical-blue py-2 border-b border-gray-100">About Us</a>
+                    <a href="#services" class="mobile-link text-lg font-medium text-gray-700 hover:text-medical-blue py-2 border-b border-gray-100">Services</a>
+                    <a href="#booking" class="mobile-link text-lg font-medium text-gray-700 hover:text-medical-blue py-2 border-b border-gray-100">Book Appointment</a>
+                    <a href="#reviews" class="mobile-link text-lg font-medium text-gray-700 hover:text-medical-blue py-2 border-b border-gray-100">Reviews</a>
+                    <a href="#contact" class="mobile-link text-lg font-medium text-gray-700 hover:text-medical-blue py-2 border-b border-gray-100">Contact</a>
+                </div>
+                <div class="mt-8">
+                    <a href="tel:09810317641" class="flex items-center justify-center gap-2 bg-medical-blue text-white px-6 py-3 rounded-xl font-semibold w-full">
+                        <i data-lucide="phone" class="w-5 h-5"></i>
+                        <span>Call: 098103 17641</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-overlay" class="fixed inset-0 bg-black/50 z-40 hidden md:hidden"></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=1920&q=80" alt="Modern Medical Clinic" class="w-full h-full object-cover">
+            <div class="hero-overlay absolute inset-0"></div>
+        </div>
+
+        <div class="absolute top-32 left-10 w-20 h-20 bg-white/10 rounded-full float-anim hidden lg:block" style="animation-delay: 0s;"></div>
+        <div class="absolute bottom-40 right-20 w-32 h-32 bg-soft-green/20 rounded-full float-anim hidden lg:block" style="animation-delay: 1s;"></div>
+        <div class="absolute top-1/2 right-1/4 w-16 h-16 bg-white/10 rounded-full float-anim hidden lg:block" style="animation-delay: 2s;"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right" data-aos-duration="1000">
+                    <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm text-white px-4 py-2 rounded-full text-sm font-medium mb-6">
+                        <span class="w-2 h-2 bg-soft-green rounded-full pulse-ring relative"></span>
+                        Open Now — Mon to Sun, 10 AM – 5 PM
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-white font-poppins leading-tight mb-6">
+                        Trusted Care,<br>
+                        <span class="text-soft-green">Experienced</span> Doctors
+                    </h1>
+                    <p class="text-lg text-white/90 mb-8 max-w-lg leading-relaxed">
+                        Your health is our priority. At Kamlesh Medical Centre, we provide comprehensive healthcare services with compassion, expertise, and state-of-the-art facilities in Paschim Vihar, Delhi.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#booking" class="inline-flex items-center gap-2 bg-soft-green text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-emerald-600 transition-all shadow-lg shadow-soft-green/40 hover:shadow-xl hover:shadow-soft-green/50 transform hover:-translate-y-1">
+                            <i data-lucide="calendar-check" class="w-5 h-5"></i>
+                            Book Appointment
+                        </a>
+                        <a href="tel:09810317641" class="inline-flex items-center gap-2 bg-white text-medical-blue px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-50 transition-all shadow-lg transform hover:-translate-y-1">
+                            <i data-lucide="phone" class="w-5 h-5"></i>
+                            Call Now
+                        </a>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-6 mt-12">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-white font-poppins">26+</div>
+                            <div class="text-sm text-white/70">Years Exp.</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-white font-poppins">10K+</div>
+                            <div class="text-sm text-white/70">Patients</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-white font-poppins">4.5</div>
+                            <div class="text-sm text-white/70">Rating</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hidden lg:block" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=600&q=80" alt="Doctor Consultation" class="rounded-3xl shadow-2xl border-4 border-white/20 w-full max-w-md mx-auto">
+                        <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl p-4 shadow-xl">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 bg-soft-green-light rounded-full flex items-center justify-center">
+                                    <i data-lucide="shield-check" class="w-6 h-6 text-soft-green"></i>
+                                </div>
+                                <div>
+                                    <div class="font-semibold text-gray-800">Certified</div>
+                                    <div class="text-sm text-gray-500">DMC Registered</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="absolute -top-6 -right-6 bg-white rounded-2xl p-4 shadow-xl">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 bg-medical-light rounded-full flex items-center justify-center">
+                                    <i data-lucide="award" class="w-6 h-6 text-medical-blue"></i>
+                                </div>
+                                <div>
+                                    <div class="font-semibold text-gray-800">MD Physician</div>
+                                    <div class="text-sm text-gray-500">Since 2000</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute bottom-0 left-0 right-0">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 120L60 110C120 100 240 80 360 70C480 60 600 60 720 65C840 70 960 80 1080 85C1200 90 1320 90 1380 90L1440 90V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="#fafbfc"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Services Quick Preview -->
+    <section class="py-20 bg-warm-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-soft-green font-semibold text-sm tracking-widest uppercase">Our Specialities</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-medical-dark font-poppins mt-2">Comprehensive Healthcare Services</h2>
+                <p class="text-gray-500 mt-4 max-w-2xl mx-auto">We offer a wide range of medical services to cater to all your healthcare needs under one roof.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="service-card bg-white rounded-2xl p-8 shadow-lg border border-gray-100" data-aos="fade-up" data-aos-delay="0">
+                    <div class="w-16 h-16 bg-pink-100 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="baby" class="w-8 h-8 text-pink-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3 font-poppins">Gynecology</h3>
+                    <p class="text-gray-500 leading-relaxed">Expert women's health care including prenatal care, menstrual disorders, and reproductive health services.</p>
+                </div>
+
+                <div class="service-card bg-white rounded-2xl p-8 shadow-lg border border-gray-100" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-medical-light rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="stethoscope" class="w-8 h-8 text-medical-blue"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3 font-poppins">General Physician</h3>
+                    <p class="text-gray-500 leading-relaxed">Comprehensive general health checkups, chronic disease management, and primary care for all ages.</p>
+                </div>
+
+                <div class="service-card bg-white rounded-2xl p-8 shadow-lg border border-gray-100" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-cyan-100 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="smile" class="w-8 h-8 text-cyan-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3 font-poppins">Dental Care</h3>
+                    <p class="text-gray-500 leading-relaxed">Complete dental solutions including cleanings, fillings, extractions, and cosmetic dentistry.</p>
+                </div>
+
+                <div class="service-card bg-white rounded-2xl p-8 shadow-lg border border-gray-100" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="heart-handshake" class="w-8 h-8 text-purple-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3 font-poppins">Pregnancy Care</h3>
+                    <p class="text-gray-500 leading-relaxed">Complete maternity care from conception to delivery with experienced obstetricians.</p>
+                </div>
+
+                <div class="service-card bg-white rounded-2xl p-8 shadow-lg border border-gray-100" data-aos="fade-up" data-aos-delay="400">
+                    <div class="w-16 h-16 bg-amber-100 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="microscope" class="w-8 h-8 text-amber-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3 font-poppins">Diagnostics</h3>
+                    <p class="text-gray-500 leading-relaxed">Advanced laboratory tests, ultrasound scans, X-rays, and comprehensive health screenings.</p>
+                </div>
+
+                <div class="service-card bg-white rounded-2xl p-8 shadow-lg border border-gray-100" data-aos="fade-up" data-aos-delay="500">
+                    <div class="w-16 h-16 bg-rose-100 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="scan" class="w-8 h-8 text-rose-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3 font-poppins">Sonography</h3>
+                    <p class="text-gray-500 leading-relaxed">High-quality ultrasound imaging for accurate diagnosis including fetal scans and abdominal imaging.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?w=600&q=80" alt="Medical Team" class="rounded-3xl shadow-2xl w-full">
+                        <div class="absolute -bottom-8 -right-8 bg-medical-blue text-white rounded-2xl p-6 shadow-xl hidden sm:block">
+                            <div class="text-4xl font-bold font-poppins">26+</div>
+                            <div class="text-sm opacity-90">Years of Experience</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div data-aos="fade-left">
+                    <span class="text-soft-green font-semibold text-sm tracking-widest uppercase">About Us</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-medical-dark font-poppins mt-2 mb-6">Dedicated to Your Health & Wellbeing</h2>
+                    <p class="text-gray-500 leading-relaxed mb-6">
+                        Kamlesh Medical Centre has been serving the community of Paschim Vihar and surrounding areas since 2000. Founded by Dr. Nitul Thapar, an MD Physician with over 26 years of experience, our clinic has grown into a trusted healthcare destination for families across Delhi.
+                    </p>
+                    <p class="text-gray-500 leading-relaxed mb-8">
+                        We believe in providing personalized care with a patient-first approach. Our team of experienced doctors and compassionate staff work tirelessly to ensure every patient receives the highest standard of medical attention in a clean, safe, and welcoming environment.
+                    </p>
+
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-soft-green-light rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="check-circle" class="w-6 h-6 text-soft-green"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Patient First</h4>
+                                <p class="text-sm text-gray-500">Personalized care for every patient</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-medical-light rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="check-circle" class="w-6 h-6 text-medical-blue"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Expert Doctors</h4>
+                                <p class="text-sm text-gray-500">Highly qualified medical team</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-pink-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="check-circle" class="w-6 h-6 text-pink-500"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Modern Equipment</h4>
+                                <p class="text-sm text-gray-500">State-of-the-art diagnostics</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="check-circle" class="w-6 h-6 text-amber-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Hygienic Environment</h4>
+                                <p class="text-sm text-gray-500">Clean & sanitized facilities</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Detail Section -->
+    <section id="services" class="py-20 bg-warm-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-soft-green font-semibold text-sm tracking-widest uppercase">What We Offer</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-medical-dark font-poppins mt-2">Our Medical Services</h2>
+                <p class="text-gray-500 mt-4 max-w-2xl mx-auto">From routine checkups to specialized treatments, we provide comprehensive healthcare for your entire family.</p>
+            </div>
+
+            <div class="space-y-12">
+                <!-- Gynecology -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg" data-aos="fade-up">
+                    <div class="grid lg:grid-cols-2">
+                        <div class="p-8 lg:p-12 flex flex-col justify-center">
+                            <div class="w-14 h-14 bg-pink-100 rounded-2xl flex items-center justify-center mb-6">
+                                <i data-lucide="baby" class="w-7 h-7 text-pink-500"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-800 font-poppins mb-4">Gynecology</h3>
+                            <p class="text-gray-500 leading-relaxed mb-6">
+                                Our gynecology department, led by Dr. Jyoti Thapar, provides comprehensive women's health services. We specialize in prenatal care, menstrual disorders, PCOS treatment, menopause management, and reproductive health.
+                            </p>
+                            <ul class="space-y-3">
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>Prenatal & Postnatal Care</li>
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>Menstrual Disorder Treatment</li>
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>PCOS & Infertility Management</li>
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>Cervical Cancer Screening</li>
+                            </ul>
+                        </div>
+                        <div class="relative h-64 lg:h-auto">
+                            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80" alt="Gynecology Care" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- General Checkup -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg" data-aos="fade-up">
+                    <div class="grid lg:grid-cols-2">
+                        <div class="relative h-64 lg:h-auto order-2 lg:order-1">
+                            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=800&q=80" alt="General Checkup" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-8 lg:p-12 flex flex-col justify-center order-1 lg:order-2">
+                            <div class="w-14 h-14 bg-medical-light rounded-2xl flex items-center justify-center mb-6">
+                                <i data-lucide="stethoscope" class="w-7 h-7 text-medical-blue"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-800 font-poppins mb-4">General Checkup</h3>
+                            <p class="text-gray-500 leading-relaxed mb-6">
+                                Regular health checkups are essential for early detection and prevention of diseases. Our general physicians provide thorough examinations, health risk assessments, and personalized wellness plans.
+                            </p>
+                            <ul class="space-y-3">
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>Complete Physical Examination</li>
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>Blood Pressure & Diabetes Monitoring</li>
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>Vaccination Services</li>
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>Health Risk Assessment</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dental Care -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg" data-aos="fade-up">
+                    <div class="grid lg:grid-cols-2">
+                        <div class="p-8 lg:p-12 flex flex-col justify-center">
+                            <div class="w-14 h-14 bg-cyan-100 rounded-2xl flex items-center justify-center mb-6">
+                                <i data-lucide="smile" class="w-7 h-7 text-cyan-600"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-800 font-poppins mb-4">Dental Care</h3>
+                            <p class="text-gray-500 leading-relaxed mb-6">
+                                Maintain your perfect smile with our comprehensive dental services. From routine cleanings to advanced procedures, our dental team ensures pain-free and effective treatments.
+                            </p>
+                            <ul class="space-y-3">
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>Teeth Cleaning & Polishing</li>
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>Fillings & Root Canal Treatment</li>
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>Tooth Extraction & Implants</li>
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>Cosmetic Dentistry</li>
+                            </ul>
+                        </div>
+                        <div class="relative h-64 lg:h-auto">
+                            <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=800&q=80" alt="Dental Treatment" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pregnancy Care -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg" data-aos="fade-up">
+                    <div class="grid lg:grid-cols-2">
+                        <div class="relative h-64 lg:h-auto order-2 lg:order-1">
+                            <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?w=800&q=80" alt="Pregnancy Care" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-8 lg:p-12 flex flex-col justify-center order-1 lg:order-2">
+                            <div class="w-14 h-14 bg-purple-100 rounded-2xl flex items-center justify-center mb-6">
+                                <i data-lucide="heart-handshake" class="w-7 h-7 text-purple-500"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-800 font-poppins mb-4">Pregnancy Care</h3>
+                            <p class="text-gray-500 leading-relaxed mb-6">
+                                Experience a safe and joyful pregnancy journey with our dedicated maternity care. We provide complete antenatal care, delivery services, and postnatal support for mothers and babies.
+                            </p>
+                            <ul class="space-y-3">
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>Antenatal Checkups & Counseling</li>
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>Fetal Ultrasound & Monitoring</li>
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>Normal & Cesarean Delivery</li>
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>Postnatal Care & Lactation Support</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Diagnostics -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg" data-aos="fade-up">
+                    <div class="grid lg:grid-cols-2">
+                        <div class="p-8 lg:p-12 flex flex-col justify-center">
+                            <div class="w-14 h-14 bg-amber-100 rounded-2xl flex items-center justify-center mb-6">
+                                <i data-lucide="microscope" class="w-7 h-7 text-amber-600"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-800 font-poppins mb-4">Diagnostics</h3>
+                            <p class="text-gray-500 leading-relaxed mb-6">
+                                Accurate diagnosis is the foundation of effective treatment. Our diagnostic center is equipped with modern technology to provide reliable and timely test results.
+                            </p>
+                            <ul class="space-y-3">
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>Blood Tests & Pathology</li>
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>Ultrasound & Sonography</li>
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>X-Ray & Digital Imaging</li>
+                                <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-soft-green"></i>ECG & Health Screenings</li>
+                            </ul>
+                        </div>
+                        <div class="relative h-64 lg:h-auto">
+                            <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?w=800&q=80" alt="Diagnostics Lab" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Facilities Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-soft-green font-semibold text-sm tracking-widest uppercase">Facilities</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-medical-dark font-poppins mt-2">World-Class Facilities</h2>
+                <p class="text-gray-500 mt-4 max-w-2xl mx-auto">We prioritize patient comfort and safety with modern amenities and strict hygiene protocols.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="feature-item bg-warm-white rounded-2xl p-8 text-center hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="0">
+                    <div class="feature-icon w-16 h-16 bg-medical-light rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="wheelchair" class="w-8 h-8 text-medical-blue"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-800 mb-2 font-poppins">Wheelchair Accessible</h3>
+                    <p class="text-gray-500 text-sm">Fully accessible entrance, elevator, restroom, and seating for patients with mobility needs.</p>
+                </div>
+
+                <div class="feature-item bg-warm-white rounded-2xl p-8 text-center hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon w-16 h-16 bg-soft-green-light rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="thermometer" class="w-8 h-8 text-soft-green"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-800 mb-2 font-poppins">Temperature Check</h3>
+                    <p class="text-gray-500 text-sm">Mandatory temperature screening for all visitors to ensure a safe environment.</p>
+                </div>
+
+                <div class="feature-item bg-warm-white rounded-2xl p-8 text-center hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="shield" class="w-8 h-8 text-blue-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-800 mb-2 font-poppins">Mask Required</h3>
+                    <p class="text-gray-500 text-sm">Strict mask policy for staff and patients to maintain infection control standards.</p>
+                </div>
+
+                <div class="feature-item bg-warm-white rounded-2xl p-8 text-center hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon w-16 h-16 bg-pink-100 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="sparkles" class="w-8 h-8 text-pink-500"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-800 mb-2 font-poppins">Clean Restrooms</h3>
+                    <p class="text-gray-500 text-sm">Well-maintained, sanitized restrooms including gender-neutral facilities.</p>
+                </div>
+
+                <div class="feature-item bg-warm-white rounded-2xl p-8 text-center hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon w-16 h-16 bg-amber-100 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="spray-can" class="w-8 h-8 text-amber-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-800 mb-2 font-poppins">Disinfected Surfaces</h3>
+                    <p class="text-gray-500 text-sm">Regular disinfection of all surfaces between patient visits for maximum safety.</p>
+                </div>
+
+                <div class="feature-item bg-warm-white rounded-2xl p-8 text-center hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-delay="500">
+                    <div class="feature-icon w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="heart" class="w-8 h-8 text-purple-500"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-800 mb-2 font-poppins">Safe & Hygienic</h3>
+                    <p class="text-gray-500 text-sm">Hospital-grade cleanliness standards maintained throughout the facility.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-20 bg-warm-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <span class="text-soft-green font-semibold text-sm tracking-widest uppercase">Book Now</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-medical-dark font-poppins mt-2 mb-6">Book Your Appointment</h2>
+                    <p class="text-gray-500 leading-relaxed mb-8">
+                        Schedule your visit with our experienced doctors. Fill out the form and we will confirm your appointment shortly. Walk-ins are also welcome!
+                    </p>
+
+                    <div class="bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
+                        <form id="appointment-form" class="space-y-6">
+                            <div class="grid sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Full Name *</label>
+                                    <input type="text" required placeholder="Enter your name" class="form-input w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:border-medical-blue">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number *</label>
+                                    <input type="tel" required placeholder="Enter phone number" class="form-input w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:border-medical-blue">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Preferred Date *</label>
+                                    <input type="date" required class="form-input w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:border-medical-blue">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Preferred Time *</label>
+                                    <select required class="form-input w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:border-medical-blue bg-white">
+                                        <option value="">Select time</option>
+                                        <option value="10:00">10:00 AM</option>
+                                        <option value="10:30">10:30 AM</option>
+                                        <option value="11:00">11:00 AM</option>
+                                        <option value="11:30">11:30 AM</option>
+                                        <option value="12:00">12:00 PM</option>
+                                        <option value="12:30">12:30 PM</option>
+                                        <option value="14:00">02:00 PM</option>
+                                        <option value="14:30">02:30 PM</option>
+                                        <option value="15:00">03:00 PM</option>
+                                        <option value="15:30">03:30 PM</option>
+                                        <option value="16:00">04:00 PM</option>
+                                        <option value="16:30">04:30 PM</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Select Service *</label>
+                                <select required class="form-input w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:border-medical-blue bg-white">
+                                    <option value="">Choose a service</option>
+                                    <option value="gynecology">Gynecology</option>
+                                    <option value="general">General Checkup</option>
+                                    <option value="dental">Dental Care</option>
+                                    <option value="pregnancy">Pregnancy Care</option>
+                                    <option value="diagnostics">Diagnostics / Lab Tests</option>
+                                    <option value="sonography">Sonography / Ultrasound</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Additional Notes (Optional)</label>
+                                <textarea rows="3" placeholder="Any specific concerns or requirements..." class="form-input w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:border-medical-blue resize-none"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-medical-blue text-white py-4 rounded-xl font-semibold text-lg hover:bg-medical-dark transition-all shadow-lg shadow-medical-blue/30 flex items-center justify-center gap-2">
+                                <i data-lucide="calendar-check" class="w-5 h-5"></i>
+                                Book Appointment
+                            </button>
+                        </form>
+
+                        <div class="mt-6 p-4 bg-amber-50 rounded-xl border border-amber-200">
+                            <div class="flex items-start gap-3">
+                                <i data-lucide="info" class="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5"></i>
+                                <div>
+                                    <p class="text-sm text-amber-800 font-medium">All online slots booked?</p>
+                                    <p class="text-sm text-amber-700 mt-1">You can call the clinic directly to book an appointment or for any other queries.</p>
+                                    <a href="tel:09810317641" class="inline-flex items-center gap-2 mt-3 text-medical-blue font-semibold hover:underline">
+                                        <i data-lucide="phone" class="w-4 h-4"></i>
+                                        Call: 098103 17641
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?w=600&q=80" alt="Doctor Appointment" class="rounded-3xl shadow-2xl w-full mb-8">
+
+                    <div class="bg-medical-blue rounded-2xl p-8 text-white">
+                        <h3 class="text-xl font-bold font-poppins mb-4">Clinic Timings</h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center py-2 border-b border-white/20">
+                                <span class="flex items-center gap-2">
+                                    <i data-lucide="calendar" class="w-4 h-4"></i>
+                                    Monday – Sunday
+                                </span>
+                                <span class="font-semibold">10:00 AM – 5:00 PM</span>
+                            </div>
+                        </div>
+                        <div class="mt-6 flex items-center gap-3 bg-white/10 rounded-xl p-4">
+                            <div class="w-10 h-10 bg-soft-green rounded-full flex items-center justify-center">
+                                <i data-lucide="clock" class="w-5 h-5 text-white"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold">Walk-ins Welcome</div>
+                                <div class="text-sm text-white/80">No appointment needed for emergencies</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-soft-green font-semibold text-sm tracking-widest uppercase">Testimonials</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-medical-dark font-poppins mt-2">What Our Patients Say</h2>
+                <p class="text-gray-500 mt-4 max-w-2xl mx-auto">Real reviews from real patients who trust us with their healthcare needs.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="testimonial-card bg-warm-white rounded-2xl p-6 border border-gray-100" data-aos="fade-up" data-aos-delay="0">
+                    <div class="flex gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4 leading-relaxed">"Excellent service. The doctors are very knowledgeable and the staff is extremely helpful. Highly recommended!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-medical-blue rounded-full flex items-center justify-center text-white font-bold text-sm">CI</div>
+                        <div>
+                            <div class="font-semibold text-gray-800 text-sm">Concept Imaging</div>
+                            <div class="text-xs text-gray-400">5 months ago</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card bg-warm-white rounded-2xl p-6 border border-gray-100" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4 leading-relaxed">"Very good service special in gynecology department. Dr. Jyoti Thapar is an amazing doctor. All heros don't wear capes!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-soft-green rounded-full flex items-center justify-center text-white font-bold text-sm">NK</div>
+                        <div>
+                            <div class="font-semibold text-gray-800 text-sm">Nand Kishore Rana</div>
+                            <div class="text-xs text-gray-400">2 years ago</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card bg-warm-white rounded-2xl p-6 border border-gray-100" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4 leading-relaxed">"Very cooperative and experienced doctor... very skilled staff... when I went for delivery of my wife. Thanks to Dr. Jyoti!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-pink-500 rounded-full flex items-center justify-center text-white font-bold text-sm">NF</div>
+                        <div>
+                            <div class="font-semibold text-gray-800 text-sm">Narendra Fageria</div>
+                            <div class="text-xs text-gray-400">2 years ago</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card bg-warm-white rounded-2xl p-6 border border-gray-100" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 star-filled fill-current"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4 leading-relaxed">"Very sincere and professional medical advisors. The Doctors are very considerate of their patients and treat them with utmost care."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-amber-500 rounded-full flex items-center justify-center text-white font-bold text-sm">HS</div>
+                        <div>
+                            <div class="font-semibold text-gray-800 text-sm">Honny Singh</div>
+                            <div class="text-xs text-gray-400">3 years ago</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-warm-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-soft-green font-semibold text-sm tracking-widest uppercase">Get In Touch</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-medical-dark font-poppins mt-2">Contact Us</h2>
+                <p class="text-gray-500 mt-4 max-w-2xl mx-auto">Visit our clinic or reach out to us for any queries. We are here to help you 24/7.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div class="space-y-8" data-aos="fade-right">
+                    <div class="bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
+                        <div class="flex items-start gap-5">
+                            <div class="w-14 h-14 bg-medical-light rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="map-pin" class="w-7 h-7 text-medical-blue"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-800 font-poppins mb-2">Address</h3>
+                                <p class="text-gray-500 leading-relaxed">
+                                    423, Nangloi Saiyed Road,<br>
+                                    Bhera Enclave, Paschim Vihar,<br>
+                                    New Delhi, Delhi 110063, India
+                                </p>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Kamlesh+Medical+Centre+Paschim+Vihar+Delhi" target="_blank" class="inline-flex items-center gap-2 mt-3 text-medical-blue font-semibold hover:underline">
+                                    <i data-lucide="navigation" class="w-4 h-4"></i>
+                                    Get Directions
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
+                        <div class="flex items-start gap-5">
+                            <div class="w-14 h-14 bg-soft-green-light rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="phone" class="w-7 h-7 text-soft-green"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-800 font-poppins mb-2">Phone</h3>
+                                <a href="tel:09810317641" class="text-gray-500 hover:text-medical-blue transition-colors text-lg">
+                                    098103 17641
+                                </a>
+                                <p class="text-sm text-gray-400 mt-1">Click to call directly</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
+                        <div class="flex items-start gap-5">
+                            <div class="w-14 h-14 bg-amber-100 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="clock" class="w-7 h-7 text-amber-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-800 font-poppins mb-2">Working Hours</h3>
+                                <div class="space-y-2">
+                                    <div class="flex justify-between text-gray-500">
+                                        <span>Monday – Sunday</span>
+                                        <span class="font-semibold text-gray-700">10:00 AM – 5:00 PM</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
+                        <div class="flex items-start gap-5">
+                            <div class="w-14 h-14 bg-pink-100 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="credit-card" class="w-7 h-7 text-pink-500"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-800 font-poppins mb-2">Payment Options</h3>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-gray-100 rounded-full text-sm text-gray-600">Cash</span>
+                                    <span class="px-3 py-1 bg-gray-100 rounded-full text-sm text-gray-600">Credit/Debit Cards</span>
+                                    <span class="px-3 py-1 bg-gray-100 rounded-full text-sm text-gray-600">UPI</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div data-aos="fade-left">
+                    <div class="map-container h-full min-h-[400px] shadow-xl">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3500.822!2d77.089!3d28.669!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDQwJzA4LjQiTiA3N8KwMDUnMjAuNCJF!5e0!3m2!1sen!2sin!4v1600000000000!5m2!1sen!2sin" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-medical-dark text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 bg-medical-blue rounded-xl flex items-center justify-center">
+                            <i data-lucide="heart-pulse" class="w-6 h-6 text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold font-poppins">Kamlesh Medical</h3>
+                            <p class="text-xs text-soft-green tracking-wider">CENTRE</p>
+                        </div>
+                    </div>
+                    <p class="text-white/70 text-sm leading-relaxed mb-4">
+                        Trusted healthcare provider in Paschim Vihar since 2000. Committed to delivering compassionate, high-quality medical care to our community.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-medical-blue transition-colors">
+                            <i data-lucide="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-medical-blue transition-colors">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-medical-blue transition-colors">
+                            <i data-lucide="twitter" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold font-poppins mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-white/70 hover:text-soft-green transition-colors text-sm">Home</a></li>
+                        <li><a href="#about" class="text-white/70 hover:text-soft-green transition-colors text-sm">About Us</a></li>
+                        <li><a href="#services" class="text-white/70 hover:text-soft-green transition-colors text-sm">Our Services</a></li>
+                        <li><a href="#booking" class="text-white/70 hover:text-soft-green transition-colors text-sm">Book Appointment</a></li>
+                        <li><a href="#reviews" class="text-white/70 hover:text-soft-green transition-colors text-sm">Patient Reviews</a></li>
+                        <li><a href="#contact" class="text-white/70 hover:text-soft-green transition-colors text-sm">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold font-poppins mb-6">Our Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#services" class="text-white/70 hover:text-soft-green transition-colors text-sm">Gynecology</a></li>
+                        <li><a href="#services" class="text-white/70 hover:text-soft-green transition-colors text-sm">General Physician</a></li>
+                        <li><a href="#services" class="text-white/70 hover:text-soft-green transition-colors text-sm">Dental Care</a></li>
+                        <li><a href="#services" class="text-white/70 hover:text-soft-green transition-colors text-sm">Pregnancy Care</a></li>
+                        <li><a href="#services" class="text-white/70 hover:text-soft-green transition-colors text-sm">Diagnostics</a></li>
+                        <li><a href="#services" class="text-white/70 hover:text-soft-green transition-colors text-sm">Sonography</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold font-poppins mb-6">Contact Info</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-soft-green flex-shrink-0 mt-0.5"></i>
+                            <span class="text-white/70 text-sm">423, Nangloi Saiyed Rd, Bhera Enclave, Paschim Vihar, Delhi 110063</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="phone" class="w-5 h-5 text-soft-green flex-shrink-0"></i>
+                            <a href="tel:09810317641" class="text-white/70 hover:text-soft-green transition-colors text-sm">098103 17641</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="clock" class="w-5 h-5 text-soft-green flex-shrink-0"></i>
+                            <span class="text-white/70 text-sm">Mon – Sun: 10 AM – 5 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8">
+                <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
+                    <p class="text-white/50 text-sm">© 2026 Kamlesh Medical Centre. All rights reserved.</p>
+                    <div class="flex gap-6">
+                        <a href="#" class="text-white/50 hover:text-white text-sm transition-colors">Privacy Policy</a>
+                        <a href="#" class="text-white/50 hover:text-white text-sm transition-colors">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col gap-3">
+        <!-- WhatsApp Button -->
+        <a href="https://wa.me/919810317641" target="_blank" class="whatsapp-btn w-14 h-14 rounded-full flex items-center justify-center text-white shadow-lg hover:scale-110 transition-transform" title="Chat on WhatsApp">
+            <i data-lucide="message-circle" class="w-7 h-7"></i>
+        </a>
+
+        <!-- Emergency Call Button -->
+        <a href="tel:09810317641" class="emergency-btn w-14 h-14 rounded-full flex items-center justify-center text-white shadow-lg hover:scale-110 transition-transform animate-pulse" title="Emergency Call">
+            <i data-lucide="phone-call" class="w-7 h-7"></i>
+        </a>
+
+        <!-- Back to Top -->
+        <button id="back-to-top" class="w-14 h-14 bg-medical-blue rounded-full flex items-center justify-center text-white shadow-lg hover:scale-110 transition-transform opacity-0 pointer-events-none">
+            <i data-lucide="chevron-up" class="w-7 h-7"></i>
+        </button>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Initialize AOS Animation
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        // Mobile Menu Toggle
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const mobileClose = document.getElementById('mobile-close');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileOverlay = document.getElementById('mobile-overlay');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function openMobileMenu() {
+            mobileMenu.classList.add('open');
+            mobileOverlay.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeMobileMenu() {
+            mobileMenu.classList.remove('open');
+            mobileOverlay.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        mobileToggle.addEventListener('click', openMobileMenu);
+        mobileClose.addEventListener('click', closeMobileMenu);
+        mobileOverlay.addEventListener('click', closeMobileMenu);
+        mobileLinks.forEach(link => link.addEventListener('click', closeMobileMenu));
+
+        // Sticky Navigation Shadow
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('nav-scrolled');
+            } else {
+                navbar.classList.remove('nav-scrolled');
+            }
+        });
+
+        // Back to Top Button
+        const backToTop = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                backToTop.classList.remove('opacity-0', 'pointer-events-none');
+            } else {
+                backToTop.classList.add('opacity-0', 'pointer-events-none');
+            }
+        });
+
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Active Navigation Link
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Form Submission
+        const appointmentForm = document.getElementById('appointment-form');
+        appointmentForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Show loading state
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<svg class="spinner w-5 h-5 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10" stroke-linecap="round" stroke-dasharray="31.416" stroke-dashoffset="10"></circle></svg> Booking...';
+            submitBtn.disabled = true;
+
+            // Simulate form submission
+            setTimeout(() => {
+                submitBtn.innerHTML = '<i data-lucide="check-circle" class="w-5 h-5 mr-2"></i> Appointment Booked!';
+                submitBtn.classList.remove('bg-medical-blue');
+                submitBtn.classList.add('bg-soft-green');
+                lucide.createIcons();
+
+                // Reset after 3 seconds
+                setTimeout(() => {
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.classList.remove('bg-soft-green');
+                    submitBtn.classList.add('bg-medical-blue');
+                    submitBtn.disabled = false;
+                    appointmentForm.reset();
+                    lucide.createIcons();
+                }, 3000);
+            }, 1500);
+        });
+
+        // Set minimum date for appointment form
+        const dateInput = document.querySelector('input[type="date"]');
+        if (dateInput) {
+            const today = new Date().toISOString().split('T')[0];
+            dateInput.setAttribute('min', today);
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
